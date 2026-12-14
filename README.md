@@ -74,7 +74,7 @@ Built with:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/satyam-code45/multimart.git
+git clone https://github.com/satyam45-dev/multimart.git
 cd multimart
 ```
 
@@ -129,7 +129,7 @@ bun run dev            # Launch development server
 
 ## 🧑‍💻 Author
 
-Made with ❤️ by [**Satyam Kumar**](https://github.com/satyam-code45)
+Made with ❤️ by [**Satyam Kumar**](https://github.com/satyam45-dev)
 
 ---
 
