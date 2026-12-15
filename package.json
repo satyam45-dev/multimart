@@ -59,7 +59,7 @@
     "graphql": "^16.8.1",
     "input-otp": "^1.4.2",
     "lucide-react": "^0.511.0",
-    "next": "15.2.4",
+    "next": "15.2.9",
     "nuqs": "2.4.1",
     "payload": "^3.40.0",
     "react": "^19.0.0",
@@ -84,7 +84,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "15.2.4",
+    "eslint-config-next": "15.2.9",
     "tailwindcss": "^4",
     "tw-animate-css": "^1.3.0",
     "typescript": "^5"
